@@ -17,7 +17,7 @@
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="catalogo.html" class="active">Catálogo</a></li>
                 <li><a href="detalle-1.html">Destacado: Elden Ring</a></li>
-                <li><a href="detalle-2.html" class="active">Destacado: Zelda TotK</a></li>  
+                <li><a href="detalle-2.html" class="active">Destacado: Zelda TotK</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
@@ -27,10 +27,9 @@
         <h2>Catálogo de Videojuegos</h2>
         <p>Selección de los mejores títulos. Los elementos con borde dorado son nuestros destacados.</p>
 
-        <!-- Contenedor de tarjetas responsivo -->
         <section class="cards-grid">
-            <!-- Elemento Destacado 1 -->
-            <article class="card featured">
+
+            <article class="card featured" id="destacado-1">
                 <span class="badge">Destacado</span>
                 <img src="16x9_EldenRingTarnishedEdition_image1600w.jpg" alt="Elden Ring">
                 <div class="card-content">
@@ -53,7 +52,7 @@
                 </div>
             </article>
 
-            <!-- Elemento Normal 3 (Repetir esta estructura hasta llegar a 20 elementos) -->
+            <!-- Elemento Normal 3 -->
             <article class="card">
                 <img src="god-of-war-ragnarok-pc-juego-steam-latin-america-cover.jpg" alt="God of War">
                 <div class="card-content">
@@ -63,8 +62,23 @@
                 </div>
             </article>
 
-            <!-- ... Añadir aquí las tarjetas 4 a 20 ... -->
+            <article class="card featured">
+                <span class="badge">Destacado</span>
+                <a href="16x9_EldenRingTarnishedEdition_image1600w.jpg" download>
+                    <img src="16x9_EldenRingTarnishedEdition_image1600w.jpg" alt="Elden Ring Edición Especial">
+                </a>
+                <div class="card-content">
+                    <h3>Elden Ring: Shadow Edition</h3>
+                    <p><strong>Género:</strong> Action RPG</p>
+                    <p><strong>Valoración:</strong> 9.9 / 10</p>
+                    <a href="16x9_EldenRingTarnishedEdition_image1600w.jpg" download class="btn">Descargar imagen</a>
+                </div>
+            </article>
         </section>
+
+        <p style="text-align: center; margin-top: 2rem;">
+            <a href="#destacado-1" class="btn">Ir al primer destacado ↑</a>
+        </p>
     </main>
 
     <footer class="main-footer">

@@ -1,17 +1,18 @@
 /* =========================================
    VARIABLES Y RESET BÁSICO
    ========================================= */
+
 :root {
-    --bg-dark: #121212;
-    --bg-card: #1e1e24;
-    --primary: #6c5ce7;
-    --primary-hover: #a29bfe;
-    --primary-active: #4834d4;
-    --accent-gold: #f1c40f;
-    --text-light: #f5f6fa;
-    --text-muted: #a4b0be;
-    --valid-color: #2ecc71;
-    --invalid-color: #e74c3c;
+    --bg-dark: #ffffff;
+    --bg-card: #9e4c04;
+    --primary: #fbcf54;
+    --primary-hover: #e6ae16;
+    --primary-active: #f3a24b;
+    --accent-gold: #ff9f1c;
+    --text-light: #d5a22a;
+    --text-muted: #c58d09;
+    --valid-color: #a77f0a;
+    --invalid-color: #e71d36;
 }
 
 * {
@@ -274,6 +275,11 @@ h2 {
 .form-group input:valid,
 .form-group textarea:valid {
     border-color: var(--valid-color);
+}
+
+.arriba {
+    text-align: center;
+    margin-top: 2.5rem;
 }
 
 /* =========================================
