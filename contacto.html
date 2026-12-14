@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVault - Contacto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="Gemini_Generated_Image_4fyy7m4fyy7m4fyy.png" alt="Logo GameVault" class="logo">
+            <h1>GameVault</h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="detalle-1.html">Destacado: Elden Ring</a></li>
+                <li><a href="detalle-2.html" class="active">Destacado: Zelda TotK</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Contacta con nosotros</h2>
+        <p>Rellena el siguiente formulario. El borde del formulario cambiará a verde cuando todos los datos sean válidos.</p>
+
+        <!-- Formulario con validación visual -->
+        <form action="#" method="post" class="contact-form">
+            
+            <!-- Input 1: Texto con Regex (Solo letras y espacios, mín 3 caracteres) -->
+            <div class="form-group">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" 
+                       pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{3,40}$" 
+                       placeholder="Ej: Miguel Nieves" required>
+                <small>Mínimo 3 letras, sin números ni símbolos.</small>
+            </div>
+
+            <!-- Input 2: Email con Regex estricto -->
+            <div class="form-group">
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" 
+                       pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" 
+                       placeholder="usuario@dominio.com" required>
+                <small>Introduce un formato de correo válido.</small>
+            </div>
+
+            <!-- Input 3: Teléfono con Regex (9 dígitos en España empezando por 6, 7, 8 o 9) -->
+            <div class="form-group">
+                <label for="telefono">Teléfono de contacto *</label>
+                <input type="tel" id="telefono" name="telefono" 
+                       pattern="^[6789]\d{8}$" 
+                       placeholder="Ej: 612345678" required>
+                <small>Debe contener 9 dígitos y empezar por 6, 7, 8 o 9.</small>
+            </div>
+
+            <!-- Input 4: Código Postal con Regex (5 dígitos) -->
+            <div class="form-group">
+                <label for="cp">Código Postal *</label>
+                <input type="text" id="cp" name="cp" 
+                       pattern="^(?:0[1-9]|[1-4]\d|5[0-2])\d{3}$" 
+                       placeholder="Ej: 06001" required>
+                <small>Código postal español válido de 5 cifras.</small>
+            </div>
+
+            <!-- Input 5: Número (Edad) -->
+            <div class="form-group">
+                <label for="edad">Edad *</label>
+                <input type="number" id="edad" name="edad" min="14" max="120" placeholder="18" required>
+            </div>
+
+            <!-- Input 6: Fecha -->
+            <div class="form-group">
+                <label for="fecha">Fecha de incidencia o consulta *</label>
+                <input type="date" id="fecha" name="fecha" required>
+            </div>
+
+            <!-- Textarea -->
+            <div class="form-group">
+                <label for="mensaje">Mensaje *</label>
+                <textarea id="mensaje" name="mensaje" rows="4" minlength="10" placeholder="Escribe tu consulta aquí..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Enviar consulta</button>
+        </form>
+    </main>
+
+    <footer class="main-footer">
+        <p> 2026 GameVault - Proyecto Web HTML5 y CSS3</p>
+    </footer>
+</body>
+</html>
